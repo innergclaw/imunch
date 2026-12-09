@@ -1,6 +1,10 @@
 /* iMunch Café — site styles */
 
-body{margin:0;background:#FBECD2;color:#1F1C16;font-family:'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+/* Pin the page to the viewport edges. overflow-x:clip (not hidden) because
+   hidden would make an ancestor a scroll container and break the sticky nav;
+   overscroll-behavior stops iOS rubber-banding the whole page sideways. */
+html{overflow-x:clip;overscroll-behavior:none}
+body{margin:0;max-width:100%;overflow-x:clip;background:#FBECD2;color:#1F1C16;font-family:'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:#1F1C16}a:hover{color:#DC5C0F}
 *{box-sizing:border-box}
 .serif{font-family:'Carter One','Poppins',system-ui,sans-serif;font-weight:400!important;letter-spacing:.005em!important}
@@ -97,7 +101,7 @@ footer>div{padding:52px 20px 32px!important;gap:32px!important}
 #halal .rv-r{flex:1 1 auto!important;width:100%}
 .halal-list{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:1fr}
 .room-img-a{order:1}.room-lbl{order:2}.room-img-b{order:3}
-.mrow{display:flex!important;overflow-x:auto;overflow-y:visible;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:16px!important;padding:6px 2px 14px;scrollbar-width:none;scroll-timeline:--mrow inline}
+.mrow{display:flex!important;overflow-x:auto;overflow-y:visible;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:16px!important;padding:6px 2px 14px;scrollbar-width:none;scroll-timeline:--mrow inline}
 .mrow::-webkit-scrollbar{display:none}
 .mrow>*{flex:0 0 84%!important;scroll-snap-align:center;min-height:0!important}
 .menu-wrap{timeline-scope:--mrow}
