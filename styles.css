@@ -15,7 +15,7 @@ a{color:#1F1C16}a:hover{color:#DC5C0F}
 .skip:hover{background:#F4AA26}
 
 /* ---------- SITE ---------- */
-.nav{position:sticky;top:0;z-index:20;background:rgba(251,236,210,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(31,28,22,.1)}
+.nav{position:sticky;top:0;z-index:20;background:#FBECD2;border-bottom:1px solid rgba(31,28,22,.1)}
 .navlink{text-decoration:none;font-weight:500;font-size:16px;padding:12px 4px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
 .btn:hover{transform:translateY(-3px)}
