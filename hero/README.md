@@ -20,12 +20,14 @@ Two cuts, chosen at load by `matchMedia`:
 
 | file | used on | size |
 |---|---|---|
-| `video/hero-wide.mp4` | ≥900px wide, landscape | 1920×1080, 8.6s |
-| `video/hero-vertical.mp4` | everything else | 1080×1920, 8.6s |
+| `video/hero-wide.mp4` | ≥900px wide, landscape | 1920×1080, 4.3s |
+| `video/hero-vertical.mp4` | everything else | 1080×1920, 4.5s |
 
-Both are cut from a real walk-in filmed at the cafe (IMG_5622): they open on the
-corner, go through the front door with its real lettering, and end on the iMunch
-logo turning into centre over the softened room. If the wide cut is missing the
+Both are the earlier generated walk-in (no hands on the door), cropped in so the
+side wall of the building never shows. The vertical cut opens at the front door
+with the real door lettering (lifted from a real clip filmed at the cafe) laid on
+the glass; it fades as the door swings open. The wide cut opens with the door
+already open. Both end on the iMunch logo over the softened room. If the wide cut is missing the
 script falls back to the vertical one rather than showing a black box.
 
 **Not scroll-scrubbed, deliberately.** Scrubbing keeps the whole video decoded and

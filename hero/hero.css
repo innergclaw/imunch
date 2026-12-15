@@ -114,7 +114,7 @@
 @media (prefers-reduced-motion:reduce){
   .vhero-vid{display:none}
   .vhero{
-    background-image:url("video/hero-poster.jpg?v=3");
+    background-image:url("video/hero-poster.jpg?v=4");
     background-size:cover;
     background-position:center;
   }
