@@ -11,7 +11,7 @@
 
   // Wide cut on landscape desktops, vertical everywhere else.
   var wide = window.matchMedia('(min-width: 900px) and (orientation: landscape)').matches;
-  var src = wide ? 'video/hero-wide.mp4?v=4' : 'video/hero-vertical.mp4?v=4';
+  var src = wide ? 'video/hero-wide.mp4?v=9' : 'video/hero-vertical.mp4?v=9';
 
   // If the wide cut isn't there yet, fall back rather than showing a black box.
   function load(url, onFail) {
@@ -20,7 +20,7 @@
     vid.load();
   }
   load(src, function () {
-    if (wide) load('video/hero-vertical.mp4?v=4', function () {});
+    if (wide) load('video/hero-vertical.mp4?v=9', function () {});
   });
 
   vid.muted = true;                 // required for autoplay

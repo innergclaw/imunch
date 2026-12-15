@@ -86,23 +86,6 @@
 .vhero-band p{margin:0;font-size:19px;line-height:1.55;max-width:520px}
 .vhero-btns{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
 
-/* The storefront photo with its icons, back from the original header.
-   Desktop: words on the left, the photo on the right, as before.
-   Phone: styles.css already stacks .hero-art full width; it sits under
-   the words here. */
-.vhero-band{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
-.vhero-band-in{flex:1 1 480px;min-width:0}
-@media (min-width:761px){
-  .vhero-band{text-align:left;padding-top:96px;padding-bottom:80px}
-  .vhero-band-in{align-items:flex-start}
-  .vhero-btns{justify-content:flex-start}
-}
-@media (max-width:760px){
-  .vhero-band{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:44px}
-  .vhero-band-in{flex:none}
-  .vhero-art{margin-top:52px}
-}
-
 @media (max-width:760px){
   .vhero{height:100svh;min-height:380px}
   .vhero-cue{bottom:18px;font-size:11px;letter-spacing:2px}
@@ -114,7 +97,7 @@
 @media (prefers-reduced-motion:reduce){
   .vhero-vid{display:none}
   .vhero{
-    background-image:url("video/hero-poster.jpg?v=4");
+    background-image:url("video/hero-poster.jpg?v=9");
     background-size:cover;
     background-position:center;
   }
