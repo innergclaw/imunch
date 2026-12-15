@@ -59,6 +59,7 @@
   opacity:.92;
   transition:opacity .25s ease, transform .25s ease;
 }
+.vhero-cue span{white-space:nowrap}
 .vhero-cue:hover{opacity:1}
 .vhero-cue svg{animation:vcue 2.1s ease-in-out infinite}
 
@@ -105,7 +106,7 @@
 
 @media (max-width:760px){
   .vhero{height:100svh;min-height:380px}
-  .vhero-cue{bottom:18px;font-size:11px;letter-spacing:2px}
+  .vhero-cue{bottom:18px;font-size:11px;letter-spacing:1.6px;width:max-content;max-width:calc(100% - 24px);padding:10px 12px}
   .vhero-band{padding:40px 20px 32px}
   .vhero-band p{font-size:17px}
 }
@@ -114,7 +115,7 @@
 @media (prefers-reduced-motion:reduce){
   .vhero-vid{display:none}
   .vhero{
-    background-image:url("video/hero-poster.jpg?v=11");
+    background-image:url("video/hero-poster.jpg?v=12");
     background-size:cover;
     background-position:center;
   }
