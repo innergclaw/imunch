@@ -99,6 +99,7 @@
 }
 @media (max-width:760px){
   .vhero-band{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:44px}
+  .vhero-band-in{flex:none}
   .vhero-art{margin-top:52px}
 }
 
