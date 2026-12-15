@@ -149,7 +149,8 @@
     document.getElementById('skip').addEventListener('click', closeSplash);
     splashTimer = setTimeout(closeSplash, 4100);
   }
-  document.getElementById('replay').addEventListener('click', function () {
+  var replayBtn = document.getElementById('replay');
+  if (replayBtn) replayBtn.addEventListener('click', function () {
     window.scrollTo(0, 0);
     if (!splash) return;
     splash.style.display = '';
