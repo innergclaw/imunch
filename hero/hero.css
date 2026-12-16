@@ -105,8 +105,14 @@
 }
 
 @media (max-width:760px){
-  .vhero{height:100svh;min-height:380px}
-  .vhero-cue{bottom:18px;font-size:11px;letter-spacing:1.6px;width:max-content;max-width:calc(100% - 24px);padding:10px 12px}
+  /* Same widescreen film as desktop. Filling a tall phone screen with it
+     would cover-crop to roughly a quarter of the frame, so the hero
+     becomes a full-width 16:9 band sitting under a solid nav instead:
+     nothing cropped, no letterbox bars, content starts right after. */
+  .vhero{height:auto;aspect-ratio:16/9;min-height:0;margin-top:0}
+  /* nav is solid and above the band now, so nothing needs shading */
+  .vhero-veil{display:none}
+  .vhero-cue{bottom:10px;font-size:10px;letter-spacing:1.4px;gap:4px;width:max-content;max-width:calc(100% - 24px);padding:7px 11px}
   .vhero-band{padding:40px 20px 32px}
   .vhero-band p{font-size:17px}
 }
@@ -115,7 +121,7 @@
 @media (prefers-reduced-motion:reduce){
   .vhero-vid{display:none}
   .vhero{
-    background-image:url("video/hero-poster.jpg?v=12");
+    background-image:url("video/hero-poster.jpg?v=15");
     background-size:cover;
     background-position:center;
   }

@@ -9,19 +9,11 @@
   var vid = document.getElementById('heroVideo');
   if (!vid) return;
 
-  // Wide cut on landscape desktops, vertical everywhere else.
-  var wide = window.matchMedia('(min-width: 900px) and (orientation: landscape)').matches;
-  var src = wide ? 'video/hero-wide.mp4?v=13' : 'video/hero-vertical.mp4?v=13';
-
-  // If the wide cut isn't there yet, fall back rather than showing a black box.
-  function load(url, onFail) {
-    vid.src = url;
-    vid.addEventListener('error', onFail, { once: true });
-    vid.load();
-  }
-  load(src, function () {
-    if (wide) load('video/hero-vertical.mp4?v=13', function () {});
-  });
+  // One cut everywhere. On phones the hero is a 16:9 band rather than a
+  // full-height panel, so the whole frame shows instead of cover-cropping
+  // a widescreen film down to a narrow centre column.
+  vid.src = 'video/hero-wide.mp4?v=15';
+  vid.load();
 
   vid.muted = true;                 // required for autoplay
   vid.setAttribute('muted', '');
@@ -65,9 +57,13 @@
   var hero = document.querySelector('.vhero');
   if (!nav || !hero) return;
 
+  // Only on screens where the hero actually sits beneath the nav. On phones
+  // the hero is a band below a solid nav, so there is nothing to float over.
+  var overlaps = window.matchMedia('(min-width: 761px)');
+
   function sync() {
     var past = window.scrollY > (hero.offsetHeight - nav.offsetHeight - 8);
-    nav.classList.toggle('over-hero', !past);
+    nav.classList.toggle('over-hero', overlaps.matches && !past);
   }
   sync();
   window.addEventListener('scroll', sync, { passive: true });

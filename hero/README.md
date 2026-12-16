@@ -16,15 +16,19 @@ Preview: https://innergclaw.github.io/imunch/hero/
 
 ## The video
 
-Two cuts, chosen at load by `matchMedia`:
+One cut everywhere:
 
 | file | used on | size |
 |---|---|---|
-| `video/hero-wide.mp4` | ≥900px wide, landscape | 1920×1080, 6.4s |
-| `video/hero-vertical.mp4` | everything else | 1080×1920, 6.8s |
+| `video/hero-wide.mp4` | every screen | 1920×1080, 6.5s |
 
-Both end on the iMunch logo spinning into centre. If the wide cut is missing the
-script falls back to the vertical one rather than showing a black box.
+It ends on the iMunch logo spinning into centre.
+
+**The hero changes shape, not footage.** On desktop it fills the viewport and the
+nav floats over it. On phones (≤760px) it becomes a full-width 16:9 band under a
+solid nav. Filling a tall phone screen with a widescreen film would cover-crop it
+to roughly a quarter of its width ~ the storefront and the street would be gone,
+leaving a narrow centre column. The band shows the whole frame with no bars.
 
 **Not scroll-scrubbed, deliberately.** Scrubbing keeps the whole video decoded and
 seeks on every scroll event, which stutters badly on mobile Safari. This autoplays
